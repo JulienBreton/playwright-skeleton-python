@@ -22,7 +22,7 @@ Durée indicative : 10 étapes d'environ 1 h, à répartir sur une ou deux semai
 
 ---
 
-### Étape 1 · Mise en route
+### Étape 1 · Mise en route ✅
 
 **Objectif :** installer le projet et voir tous les tests passer.
 
