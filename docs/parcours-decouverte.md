@@ -38,7 +38,7 @@ Durée indicative : 10 étapes d'environ 1 h, à répartir sur une ou deux semai
 
 ---
 
-### Étape 2 · Lancer, filtrer, déboguer
+### Étape 2 · Lancer, filtrer, déboguer ✅
 
 **Objectif :** maîtriser les commandes du quotidien.
 
