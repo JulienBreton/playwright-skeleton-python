@@ -81,7 +81,7 @@ Le UI mode (`--ui`) n'existe pas en Python : voir [le comparatif UI mode / Trace
 
 ---
 
-### Étape 4 · Les page objects
+### Étape 4 · Les page objects ✅
 
 **Objectif :** écrire sa première page.
 
