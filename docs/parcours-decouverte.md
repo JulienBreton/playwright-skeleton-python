@@ -22,7 +22,7 @@ Durée indicative : 10 étapes d'environ 1 h, à répartir sur une ou deux semai
 
 ---
 
-### Étape 1 · Mise en route
+### Étape 1 · Mise en route ✅
 
 **Objectif :** installer le projet et voir tous les tests passer.
 
@@ -38,7 +38,7 @@ Durée indicative : 10 étapes d'environ 1 h, à répartir sur une ou deux semai
 
 ---
 
-### Étape 2 · Lancer, filtrer, déboguer
+### Étape 2 · Lancer, filtrer, déboguer ✅
 
 **Objectif :** maîtriser les commandes du quotidien.
 
@@ -57,7 +57,7 @@ Le UI mode (`--ui`) n'existe pas en Python : voir [le comparatif UI mode / Trace
 
 ---
 
-### Étape 3 · Lire un test de bout en bout
+### Étape 3 · Lire un test de bout en bout ✅
 
 **Objectif :** suivre le chemin complet d'un test, du test jusqu'au navigateur.
 
@@ -81,7 +81,7 @@ Le UI mode (`--ui`) n'existe pas en Python : voir [le comparatif UI mode / Trace
 
 ---
 
-### Étape 4 · Les page objects
+### Étape 4 · Les page objects ✅
 
 **Objectif :** écrire sa première page.
 

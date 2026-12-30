@@ -5,6 +5,7 @@ from playwright.sync_api import Page
 
 from framework.pages.account_page import AccountPage
 from framework.pages.admin_dashboard_page import AdminDashboardPage
+from framework.pages.contact_page import ContactPage
 from framework.pages.home_page import HomePage
 from framework.pages.login_page import LoginPage
 
@@ -27,3 +28,8 @@ def account_page(page: Page) -> AccountPage:
 @pytest.fixture
 def admin_dashboard_page(page: Page) -> AdminDashboardPage:
     return AdminDashboardPage(page)
+
+
+@pytest.fixture
+def contact_page(page: Page) -> ContactPage:
+    return ContactPage(page)
