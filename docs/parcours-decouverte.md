@@ -57,7 +57,7 @@ Le UI mode (`--ui`) n'existe pas en Python : voir [le comparatif UI mode / Trace
 
 ---
 
-### Étape 3 · Lire un test de bout en bout
+### Étape 3 · Lire un test de bout en bout ✅
 
 **Objectif :** suivre le chemin complet d'un test, du test jusqu'au navigateur.
 
